@@ -26,8 +26,18 @@ There can be a lot of things going wrong whilst using these engines. If a proble
 8. Check that all of the values are set correctly (RPS limiter of the engine as well as of the microcontroller)
 9. If the engine spontaneously combusts, the problem is cooling
 
+## Tutorials / Further resources
+(links and explanations)
+
 ## Getting HELP
 When asking for help on the forum (link) or discord (link) it is best practice to include:
 * An exact description of the problem
 * A description of the expected behavior as well as the current behavior
 * A list of things that you have already tried
+
+# Modulare Engines
+The second type are modular engines, you can filter for all of their parts in the editor by typing `mod` in the search bar. These can be split up into three distinct sizes: 1x1, 3x3, 5x5. There are basic parts that are available in all of the sizes.
+These parts are:
+* Cylinder
+* Crankshaft
+* 
