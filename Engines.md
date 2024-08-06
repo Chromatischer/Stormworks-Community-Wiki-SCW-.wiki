@@ -1,10 +1,9 @@
-# Engines
-In Stormworks there are two different groups of engines.
+In Stormworks there are two different groups of engines:
 
-## Prefab Engines
+# Prefab Engines
 The first group are the Prefabricated engines, these are the engines that you can access from the build menu. They come in three sizes, small medium and large. 
 
-### Inputs Outputs and Control
+## Inputs Outputs and Control
 All of them have inputs for Air, Fuel and outputs for exhaust as well as a cooling loop (add link) with one IN and one OUTput. They have a single crankshaft.
 Each prefab engine has two logic outputs, one for the temperature, as well as a second one for the current RPS.
 The throttle input takes numbers between 0 and 1. If the throttle is 0, the engine will eventually stall. If it is set to 1, the engine will increase RPS until it hit the limiter and then stop increasing. If a specific RPS value should be reached, a microcontroller (insert link) has to be used because throttle 0.5 can result in different power output depending on the demand or force that is applied to the engine.
