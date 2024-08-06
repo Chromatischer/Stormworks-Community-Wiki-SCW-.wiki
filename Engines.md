@@ -27,6 +27,7 @@ There can be a lot of things going wrong whilst using these engines. If a proble
 8. Check that all of the values are set correctly (RPS limiter of the engine as well as of the microcontroller)
 9. If the engine spontaneously combusts, the problem is cooling
 
+## Getting HELP
 When asking for help on the forum (link) or discord (link) it is best practice to include:
 * An exact description of the problem
 * A description of the expected behavior as well as the current behavior
